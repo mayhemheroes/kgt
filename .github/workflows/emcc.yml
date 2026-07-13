@@ -1,6 +1,6 @@
 name: Emscripten
 
-on: [push]
+on: workflow_dispatch  # trigger stripped at archive time (was: [push])
 
 jobs:
   build:
