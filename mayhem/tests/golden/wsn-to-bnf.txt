@@ -1,0 +1,17 @@
+<syntax> ::= <rule>
+
+<rule> ::= "<" <rule-name> ">" "::=" <expression> <line-end>
+
+<expression> ::= <list>
+
+<line-end> ::= <EOL>
+	| <line-end> <line-end>
+
+<list> ::= <term>
+
+<term> ::= <literal>
+	| "<" <rule-name> ">"
+
+<literal> ::= "" "" <text> "" ""
+	| "'" <text> "'"
+

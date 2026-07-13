@@ -1,0 +1,12 @@
+project: kgt
+target: kgt
+
+# libfuzzer: true — marker for fuzz-smoke.sh; the cmd is an in-process libFuzzer binary and
+# Mayhem auto-detects it from the binary. (Not a real Mayhemfile key — the schema rejects it.)
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/kgt/testsuite
+
+cmds:
+  - cmd: /mayhem/build/bin/kgt

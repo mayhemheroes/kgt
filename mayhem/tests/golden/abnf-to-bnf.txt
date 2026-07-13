@@ -1,0 +1,50 @@
+<date-time> ::= <date> <time>
+
+<day-of-week> ::=
+	| <obs-day-of-week>
+
+<day-name> ::=
+	|
+	|
+	|
+	|
+	|
+	|
+
+<date> ::= <day> <month> <year>
+
+<day> ::=
+	| <obs-day>
+
+<month> ::=
+	|
+	|
+	|
+	|
+	|
+	|
+	|
+	|
+	|
+	|
+	|
+
+<year> ::=
+	| <obs-year>
+
+<time> ::= <time-of-day> <zone>
+
+<time-of-day> ::= <hour> ":" <minute>
+
+<hour> ::= <DIGIT>
+	| <obs-hour>
+
+<minute> ::= <DIGIT>
+	| <obs-minute>
+
+<second> ::= <DIGIT>
+	| <obs-second>
+
+<zone> ::=
+	| <obs-zone>
+

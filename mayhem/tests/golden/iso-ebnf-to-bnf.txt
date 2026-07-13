@@ -1,0 +1,9 @@
+<expr> ::= <term>
+
+<term> ::= <factor>
+
+<factor> ::= "(" <expr> ")"
+	| <const>
+
+<const> ::= <INTEGER>
+

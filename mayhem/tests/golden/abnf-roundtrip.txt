@@ -1,0 +1,26 @@
+date-time = [ day-of-week "," ] date time [ CFWS ]
+
+day-of-week = [ FWS ] day-name / obs-day-of-week
+
+day-name = %i"mon" / %i"tue" / %i"wed" / %i"thu" / %i"fri" / %i"sat" / %i"sun"
+
+date = day month year
+
+day = [ FWS ] 1*2DIGIT FWS / obs-day
+
+month = %i"jan" / %i"feb" / %i"mar" / %i"apr" / %i"may" / %i"jun" / %i"jul" / %i"aug" / %i"sep" / %i"oct" / %i"nov" / %i"dec"
+
+year = FWS 4*DIGIT FWS / obs-year
+
+time = time-of-day zone
+
+time-of-day = hour ":" minute [ ":" second ]
+
+hour = 2DIGIT / obs-hour
+
+minute = 2DIGIT / obs-minute
+
+second = 2DIGIT / obs-second
+
+zone = FWS ("+" / "-") 4DIGIT / obs-zone
+

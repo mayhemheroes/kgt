@@ -1,0 +1,33 @@
+syntax:
+    ||--v------- rule ------->--||
+        |                    |
+        `-- rule -- syntax --'
+
+rule:
+    ||-- "<" -- rule-name -- ">" -- "::=" -- expression -- line-end --||
+
+expression:
+    ||--v------------ list ------------->--||
+        |                               |
+        `-- list -- "|" -- expression --'
+
+line-end:
+    ||--v---- EOL ----->--||
+        |              |
+        `-- line-end --'
+
+list:
+    ||--v------ term ------>--||
+        |                  |
+        `-- term -- list --'
+
+term:
+    ||--v---------- literal ---------->--||
+        |                             |
+        `-- "<" -- rule-name -- ">" --'
+
+literal:
+    ||--v-- "\"" -- text -- "\"" -->--||
+        |                          |
+        `--- "'" -- text -- "'" ---'
+
